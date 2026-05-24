@@ -1,0 +1,8 @@
+# Build output
+/ghostarchive
+/ghostarchive.exe
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
